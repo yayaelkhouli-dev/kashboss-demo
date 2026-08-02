@@ -1,11 +1,11 @@
 {
-    "name": "kashboss_waybill",
-    "short_name": "kashboss_waybill",
+    "name": "كاشبوص للنقل والشحن",
+    "short_name": "كاشبوص",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0D2B45",
+    "theme_color": "#0D2B45",
+    "description": "نظام إدارة النقل والشحن",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
